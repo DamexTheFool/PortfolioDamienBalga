@@ -181,11 +181,17 @@
     <button class="filter-btn active" data-filter="all">
       <span data-i18n="work.f.all">Tout</span>&nbsp;<span class="count" id="cnt-all">0</span>
     </button>
+    <button class="filter-btn" data-filter="showreel">
+      <span data-i18n="work.f.showreel">Showreel</span>&nbsp;<span class="count" id="cnt-showreel">0</span>
+    </button>
     <button class="filter-btn" data-filter="film">
       <span data-i18n="work.f.film">Film</span>&nbsp;<span class="count" id="cnt-film">0</span>
     </button>
     <button class="filter-btn" data-filter="publicite">
       <span data-i18n="work.f.ad">Publicité</span>&nbsp;<span class="count" id="cnt-publicite">0</span>
+    </button>
+    <button class="filter-btn" data-filter="concert">
+      <span data-i18n="work.f.concert">Concert</span>&nbsp;<span class="count" id="cnt-concert">0</span>
     </button>
     <button class="filter-btn" data-filter="loisir">
       <span data-i18n="work.f.leisure">Loisir</span>&nbsp;<span class="count" id="cnt-loisir">0</span>
@@ -209,6 +215,49 @@
 
 
     <!-- ── FIRST ───────────────────────────────── -->
+
+    <div class="work-item fade-up" data-category="showreel">
+      <iframe
+        src="https://player.vimeo.com/video/1237622706?autoplay=0&muted=1&title=0&byline=0"
+        allow="autoplay; fullscreen; picture-in-picture" allowfullscreen
+        loading="lazy" title="Showreel 2026">
+      </iframe>
+      <div class="work-info">
+        <h3>Showreel 2026</h3>
+        <p data-i18n="type.showreel">Showreel</p>
+      </div>
+    </div>
+    
+    <div class="work-item fade-up" data-category="loisir">
+      <iframe
+        src="https://www.youtube.com/embed/iOAZGKvQk6U"
+        title="Hannibal Look Dev"
+        loading="lazy"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+      </iframe>
+      <div class="work-info">
+        <h3>Hannibal Look Dev</h3>
+        <p data-i18n="type.leisure">Loisir</p>
+      </div>
+    </div>
+
+    <div class="work-item fade-up" data-category="concert">
+      <iframe
+        src="https://www.youtube.com/embed/OrdP4LKRbVU"
+        title="Symbioz"
+        loading="lazy"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+      </iframe>
+      <div class="work-info">
+        <h3>Symbioz</h3>
+        <p data-i18n="type.concert">Concert</p>
+      </div>
+    </div>
+
     <div class="work-item fade-up" data-category="loisir">
       <iframe
         src="https://player.vimeo.com/video/1206544537?autoplay=0&muted=1&title=0&byline=0"
